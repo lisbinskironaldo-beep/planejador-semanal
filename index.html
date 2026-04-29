@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejador Semanal | Quadro de horários online</title>
+    <meta name="description" content="Planejador semanal online para montar quadro de horários, matérias, tarefas e pausas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-mode="qts">
+    <header class="classic-topbar">
+        <a class="classic-brand" href="./" aria-label="Planejador Semanal">
+            <span>PS</span>
+            <strong>Planejador Semanal</strong>
+        </a>
+        <div class="classic-actions" aria-label="Ações">
+            <button id="printQtsBtn" class="icon-button" type="button" title="Imprimir" aria-label="Imprimir">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 8V4h10v4" />
+                    <rect x="4" y="8" width="16" height="8" rx="2" />
+                    <path d="M7 14h10v6H7z" />
+                </svg>
+            </button>
+            <button id="focusModeBtn" class="icon-button" type="button" title="Modo foco" aria-label="Modo foco">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="6" />
+                    <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+                </svg>
+            </button>
+            <button id="themeBtn" class="icon-button" type="button" title="Modo escuro" aria-label="Modo escuro">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5z" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="classic-page">
+        <section class="classic-intro" aria-label="Apresentação">
+            <div>
+                <span class="classic-kicker">Planejador semanal</span>
+                <h1>Monte seu quadro de horários da semana.</h1>
+                <p>Organize matérias, tarefas, horários e pausas em uma tabela simples, editável e pronta para imprimir.</p>
+            </div>
+            <a class="papiro-ad" href="https://rota-nota.vercel.app/" target="_blank" rel="noopener" aria-label="Conheça o Papiro">
+                <span>Também do mesmo criador</span>
+                <strong>Papiro</strong>
+                <small>Transforme PDFs em estudo, pratique questões e organize sua rotina.</small>
+            </a>
+        </section>
+
+        <section id="qtsModule" class="module active" aria-label="Planejador semanal"></section>
+    </main>
+
+    <footer class="classic-footer">
+        <span>Planejador Semanal é uma ferramenta independente.</span>
+        <a href="https://rota-nota.vercel.app/" target="_blank" rel="noopener">Conhecer Papiro</a>
+    </footer>
+
+    <script src="qts.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
